@@ -19,6 +19,9 @@ SEEgle Project is an attempt to free the internet of AI slop. Recently, everythi
 + LookCalendar: Calendar
 + DoTasks: Tasks
 + SeeClock: Ultimate solution for Time & Time Management
++ LookMail: Private Email
++ EyesMail: Email Aliases
++ SeeMail: Temporary Emails
 + More coming soon.
 
 # Discontinued Services (RIP)
