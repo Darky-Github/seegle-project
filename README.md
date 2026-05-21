@@ -1,2 +1,31 @@
-# seegle-project
-The Official Github Repo for the SEEgle Internet Project. 
+# SEEgle Internet Project
+
+SEEgle gives privacy, security, anonymity (sometimes) without AI slop. 
+
+## Goal
+
+SEEgle Project is an attempt to free the internet of AI slop. Recently, everything has an AI built in. And some of the features can't be opted out of. To solve this SEEgle has and will make tools and services without any AI. People can choose how they want their experience to be. And they will be sure of what they know instead of just relying on AI. AI hallucinations can be harmful at times, so that is why humans should do their stuff on their own.
+
+# Services
+
++ SEEgle Meta-Search Engine
+
+# Planned Services
+
++ SEEgle Search: Independent Search Engine
++ Search Searcher Search Engine: The Search Engine to find your best Search Engine
++ Eyes Browser: Web Browser
++ CalcIT: Advanced Calculator
++ LookCalendar: Calendar
++ DoTasks: Tasks
++ SeeClock: Ultimate solution for Time & Time Management
++ More coming soon.
+
+# Discontinued Services (RIP)
+
++ SEErch Engine: Independent Search Engine with Modes to tweak your results (This feature will be available in SEEgle Search too)
+
+# Donate
+
++ Right now I have no way for getting donated but if you like the service then please share it with your friends and family.
+Thanks ( ˶ˆᗜˆ˵ ) 
