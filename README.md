@@ -8,7 +8,7 @@ SEEgle Project is an attempt to free the internet of AI slop. Recently, everythi
 
 # Services
 
-+ SEEgle Meta-Search Engine
++ SeeLookGo: Privacy Friendly DuckDuckGo Wrapper with BM25F-TP & DFR Ranking. Mwmbl as a Fallback.
 
 # Planned Services
 
@@ -26,7 +26,10 @@ SEEgle Project is an attempt to free the internet of AI slop. Recently, everythi
 
 # Discontinued Services (RIP)
 
-+ SEErch Engine: Independent Search Engine with Modes to tweak your results (This feature will be available in SEEgle Search too)
++ SEErch Engine (RIP): Independent Search Engine with Modes to tweak your results (This feature will be available in SEEgle Search too)
++ SEEgle Meta Search engine: WebSurfx based. you will not be missed
++ Yeast Crawler (RIP): The first ever Crawler I made. foundation for the Searchcovery Crawler
++ Searchcovery Crawler: The now discontinued official Crawler for SEErch Engine
 
 # Donate
 
