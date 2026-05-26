@@ -8,7 +8,12 @@ SEEgle Project is an attempt to free the internet of AI slop. Recently, everythi
 
 # Services
 
-+ SeeLookGo: Privacy Friendly DuckDuckGo Wrapper with BM25F-TP & DFR Ranking. Mwmbl as a Fallback.
++ SoulMail: Mailtm based Temp mail
++ Discovery Crawler: Web Crawler for Search Engines. Forked from Searchcovery
+
+# In development
+
++ Metagle: A Hybrid Anonymous & Antislop Search Engine. Uses Fastcrawl's Search API and its own index for news, forums, and shopping. The first step to SEEgle Search
 
 # Planned Services
 
@@ -30,8 +35,10 @@ SEEgle Project is an attempt to free the internet of AI slop. Recently, everythi
 + SEEgle Meta Search engine: WebSurfx based. you will not be missed
 + Yeast Crawler (RIP): The first ever Crawler I made. foundation for the Searchcovery Crawler
 + Searchcovery Crawler: The now discontinued official Crawler for SEErch Engine
++ SeeLookGo: Privacy Friendly DuckDuckGo Wrapper with BM25F-TP & DFR Ranking. Mwmble as a Fallback
+
 
 # Donate
 
 + Right now I have no way for getting donated but if you like the service then please share it with your friends and family.
-Thanks ( ˶ˆᗜˆ˵ ) 
+Thanks ( ˶ˆᗜˆ˵ )
